@@ -1,0 +1,24 @@
+{
+  "frozen_at": "2026-12-17T11:40:00+08:00",
+  "files": {
+    "sim.py": "a0fc3774736cebe9d7e9ecfa23d246225a70e54de0c58fadd4919773db91aac5",
+    "pilot.py": "c2567f7bbd187a1319fa8d6d0338aae63f2fbf400040064b8e98c5e1d751820c",
+    "experiment.json": "1da6a7233b994cf9d6d041a670648ba9e7eaa6e01ab412bafebc4fe782af13da",
+    "docs/PROTOCOL.md": "53f374b6a8f9bc2b264ad87eea0d78fc67318feffa5f5cb882a6c3807cd53562",
+    "docs/repair.diff": "765aff6b04bf7cfd7465e33441acf6ea2aa45c3f2c911a70405653d405279743"
+  },
+  "user_approval": "采纳，仅限本地仿真验证",
+  "formal_seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "total_episodes": 60
+}

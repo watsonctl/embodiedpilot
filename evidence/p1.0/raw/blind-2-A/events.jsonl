@@ -1,0 +1,8 @@
+{"v": 1, "run": "blind-2-A", "seq": 1, "kind": "start", "seed": 2, "case": "blind", "arm": "A", "k": 1, "limit": 120, "task": "68d43c13acf87695f75efd2c630610e71aa65bd2a192308385e18de3596ec9c4", "plan": "065001918d67f175311d7798b705356b3570e566c6af55773d51e8ddfbf4c751", "code": "dd23ff84ab80437170549ec07ed37b1b76e933ca9972f8252d6d73040da34f61"}
+{"v": 1, "run": "blind-2-A", "seq": 2, "kind": "runtime", "executor": "ReplanningToolExecutor"}
+{"v": 1, "run": "blind-2-A", "seq": 3, "kind": "initial", "fingerprint": "052484e87985657f0bbd2f651c541af2fa9c05e60cafb0a6dfe1a456ed8da62f"}
+{"v": 1, "run": "blind-2-A", "seq": 4, "kind": "submit", "identity": {"episode_id": "blind-2-A", "request_id": "86e7e6070b5842cba499fbaf8107bc9c", "sequence": 1, "execution_id": "4950eb399938"}, "expected": 0, "remaining": 119, "command": "453561a2fa646f4215b0ccfe0bd45d67d8fd2b1dc9680e47f13027e1c15c84c8"}
+{"v": 1, "run": "blind-2-A", "seq": 5, "kind": "timeout", "identity": {"episode_id": "blind-2-A", "request_id": "86e7e6070b5842cba499fbaf8107bc9c", "sequence": 1, "execution_id": "4950eb399938"}}
+{"v": 1, "run": "blind-2-A", "seq": 6, "kind": "tool", "job": "4950eb399938", "name": "move", "success": false, "phase": "operator_required"}
+{"v": 1, "run": "blind-2-A", "seq": 7, "kind": "handoff", "job": "4950eb399938"}
+{"v": 1, "run": "blind-2-A", "seq": 8, "kind": "end", "seconds": 4.214, "usd": 0}

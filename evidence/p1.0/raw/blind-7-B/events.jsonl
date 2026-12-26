@@ -1,0 +1,10 @@
+{"v": 1, "run": "blind-7-B", "seq": 1, "kind": "start", "seed": 7, "case": "blind", "arm": "B", "k": 1, "limit": 120, "task": "68d43c13acf87695f75efd2c630610e71aa65bd2a192308385e18de3596ec9c4", "plan": "065001918d67f175311d7798b705356b3570e566c6af55773d51e8ddfbf4c751", "code": "dd23ff84ab80437170549ec07ed37b1b76e933ca9972f8252d6d73040da34f61"}
+{"v": 1, "run": "blind-7-B", "seq": 2, "kind": "runtime", "executor": "ReplanningToolExecutor"}
+{"v": 1, "run": "blind-7-B", "seq": 3, "kind": "initial", "fingerprint": "c5444b20e0bc7f3922f613360083f52313bba3ac5b123ed9871c226c58ea4692"}
+{"v": 1, "run": "blind-7-B", "seq": 4, "kind": "submit", "identity": {"episode_id": "blind-7-B", "request_id": "bb438738c6a547718b2825f2eb81e9a9", "sequence": 1, "execution_id": "21d03a0f0c4c"}, "expected": 0, "remaining": 119, "command": "fa897e935cacabb4d1a78673dfc4b105bea5e673ab8498e17a76b8bf1ee336e2"}
+{"v": 1, "run": "blind-7-B", "seq": 5, "kind": "timeout", "identity": {"episode_id": "blind-7-B", "request_id": "bb438738c6a547718b2825f2eb81e9a9", "sequence": 1, "execution_id": "21d03a0f0c4c"}}
+{"v": 1, "run": "blind-7-B", "seq": 6, "kind": "observe", "current": 1, "identity": {"episode_id": "blind-7-B", "request_id": "bb438738c6a547718b2825f2eb81e9a9", "sequence": 1, "execution_id": "21d03a0f0c4c"}}
+{"v": 1, "run": "blind-7-B", "seq": 7, "kind": "decision", "identity": {"episode_id": "blind-7-B", "request_id": "bb438738c6a547718b2825f2eb81e9a9", "sequence": 1, "execution_id": "21d03a0f0c4c"}, "expected": 0, "current": 1, "evidence": {}, "verdict": "unknown"}
+{"v": 1, "run": "blind-7-B", "seq": 8, "kind": "tool", "job": "21d03a0f0c4c", "name": "move", "success": false, "phase": "operator_required"}
+{"v": 1, "run": "blind-7-B", "seq": 9, "kind": "handoff", "job": "21d03a0f0c4c"}
+{"v": 1, "run": "blind-7-B", "seq": 10, "kind": "end", "seconds": 4.206, "usd": 0}

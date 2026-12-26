@@ -1,0 +1,31 @@
+--- a/sim.py
++++ b/sim.py
+@@ -72,7 +72,27 @@
+             return self.transport(send, client, method, path, body)
+         except TimeoutError:
+             self.emit('timeout', identity=identity)
+-            raise
++            if self.arm == 'A' or self.used:
++                raise
++            self.used = True
++            current, receipt = None, {}
++            try:
++                snap = client.latest_snapshot()
++                if snap['episode_id'] != identity['episode_id']:
++                    raise ValueError('snapshot drift')
++                current = snap['source_current_state_version']
++                self.emit('observe', current=current, identity=identity)
++                receipt = client.request_status(identity['request_id'])
++                evidence = fields(receipt)
++            except Exception:
++                evidence = {}
++            verdict = classify(identity, expected, current, evidence)
++            self.emit('decision', identity=identity, expected=expected,
++                      current=current, evidence=evidence, verdict=verdict)
++            if verdict != 'executed':
++                raise
++            # Upstream still validates ActionReply, including the nested identity.
++            return json.dumps(receipt['result']).encode()
+ 
+ 
+ def run_tools(url, out, link, emit):

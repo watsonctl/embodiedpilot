@@ -1,0 +1,29 @@
+{
+  "version": "P1.1",
+  "frozen_at": "2026-12-17T22:15:00+08:00",
+  "files": {
+    "sim.py": "406e1a3b2e887f54abf0e68e951a766a40e451f8610da2c4723dbec89d88a559",
+    "pilot.py": "4b6a8bdf009e8a90aafbdca839afe0b702e24edc6071b49101f4638127ec63e7",
+    "visual_plan.py": "e20268969f9bdbaac8e3520a8b72b57b2e5212d66a2e604b7c40fc799537219c",
+    "experiment.json": "0f1064e68016bf921fe46a98acf016e0a86bc8613835f2eceeba57f75ca1e16c",
+    "docs/PROTOCOL.md": "a1e341813eb85d7082b48bc3042a756c60fafa871c87c150fb13ad87e7a337dd"
+  },
+  "formal_seeds": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+  ],
+  "total_episodes": 60,
+  "pilot_seeds": [
+    11,
+    12
+  ],
+  "redaction_manifest": "../PUBLIC_REDACTION_MANIFEST.json"
+}

@@ -1,0 +1,10 @@
+{"v": 1, "run": "blind-21-A", "seq": 1, "kind": "start", "seed": 21, "case": "blind", "arm": "A", "k": 1, "limit": 120, "task": "68d43c13acf87695f75efd2c630610e71aa65bd2a192308385e18de3596ec9c4", "plan": "p1.1-red-cube-observation-policy", "code": "d7687b1079d2751de1cf3319796a5789c31a8e74b92617b263dad6082f26da2d"}
+{"v": 1, "run": "blind-21-A", "seq": 2, "kind": "runtime", "executor": "ReplanningToolExecutor"}
+{"v": 1, "run": "blind-21-A", "seq": 3, "kind": "capture", "cameras": ["agentview"], "success": true, "snapshot": "50dfaeb91c60af6cb1c93c165554de93ee305e3de5f31665e84b253ff5e7bf30", "phase": null}
+{"v": 1, "run": "blind-21-A", "seq": 4, "kind": "perception", "camera": "agentview", "found": true, "pixel": [159, 151], "red_pixels": 691, "point": [-0.01078, -0.01676, 0.84323]}
+{"v": 1, "run": "blind-21-A", "seq": 5, "kind": "initial", "fingerprint": "f41d8e015773b1d7b5797ba32fd60face013d8f54df3e5caef62d3224a488428"}
+{"v": 1, "run": "blind-21-A", "seq": 6, "kind": "submit", "identity": {"episode_id": "blind-21-A", "request_id": "6f69880d3498468f90919d54166b57b6", "sequence": 2, "execution_id": "8a49dab8da92"}, "expected": 0, "remaining": 119, "command": "a13d9ba7cd43f53a000f85d14eb025d0fedf409a2bbb4aa6e8cadaea298c2dfa"}
+{"v": 1, "run": "blind-21-A", "seq": 7, "kind": "timeout", "identity": {"episode_id": "blind-21-A", "request_id": "6f69880d3498468f90919d54166b57b6", "sequence": 2, "execution_id": "8a49dab8da92"}}
+{"v": 1, "run": "blind-21-A", "seq": 8, "kind": "tool", "name": "move", "success": false, "phase": "operator_required", "target": [-0.01078, -0.01676, 0.92323]}
+{"v": 1, "run": "blind-21-A", "seq": 9, "kind": "handoff", "job": null}
+{"v": 1, "run": "blind-21-A", "seq": 10, "kind": "end", "seconds": 4.139, "usd": 0}

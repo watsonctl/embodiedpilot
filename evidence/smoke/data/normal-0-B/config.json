@@ -1,0 +1,15 @@
+{
+  "task_id": "robosuite-lift-panda",
+  "task_sha256": "68d43c13acf87695f75efd2c630610e71aa65bd2a192308385e18de3596ec9c4",
+  "robouse_version": "0.4.1",
+  "backend": "robosuite",
+  "seed": 0,
+  "cameras": [
+    "agentview",
+    "robot0_eye_in_hand"
+  ],
+  "depth_enabled": true,
+  "evaluation_profile": "uni-robot-agent-rgb-proprio",
+  "worker_family": null,
+  "task_budget_s": 1200.0
+}

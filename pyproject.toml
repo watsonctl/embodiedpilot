@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "embodiedpilot-p1"
+version = "0.1.0"
+description = "Replay and regression evidence for a robot-agent receipt repair"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+readme = "README.md"
+
+[project.scripts]
+embodiedpilot = "ep:main"
+
+[tool.setuptools]
+py-modules = ["ep", "pilot", "sim", "visual_plan"]

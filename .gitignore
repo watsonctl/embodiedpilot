@@ -1,0 +1,24 @@
+# Byte-compiled / Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Packaging / environments
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local runtime outputs (keep curated demo/, evidence/, examples/)
+runs/
+*.log

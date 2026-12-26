@@ -1,0 +1,12 @@
+{"v": 1, "run": "blind-14-B", "seq": 1, "kind": "start", "seed": 14, "case": "blind", "arm": "B", "k": 1, "limit": 120, "task": "68d43c13acf87695f75efd2c630610e71aa65bd2a192308385e18de3596ec9c4", "plan": "p1.1-red-cube-observation-policy", "code": "d7687b1079d2751de1cf3319796a5789c31a8e74b92617b263dad6082f26da2d"}
+{"v": 1, "run": "blind-14-B", "seq": 2, "kind": "runtime", "executor": "ReplanningToolExecutor"}
+{"v": 1, "run": "blind-14-B", "seq": 3, "kind": "capture", "cameras": ["agentview"], "success": true, "snapshot": "d1bb199112a9416356b8da19ec1c68f63735828d7f022c52d652c4b437d04971", "phase": null}
+{"v": 1, "run": "blind-14-B", "seq": 4, "kind": "perception", "camera": "agentview", "found": true, "pixel": [168, 166], "red_pixels": 700, "point": [0.01172, 0.01094, 0.84245]}
+{"v": 1, "run": "blind-14-B", "seq": 5, "kind": "initial", "fingerprint": "5c87a5b4064744f10a1aa4e6dd8e731ee3f72813a18cdd68b5f0c10d52fef51f"}
+{"v": 1, "run": "blind-14-B", "seq": 6, "kind": "submit", "identity": {"episode_id": "blind-14-B", "request_id": "a364964c4fa241709a3b299a3ebbebb4", "sequence": 2, "execution_id": "76d31829a280"}, "expected": 0, "remaining": 119, "command": "4a8746449c3d98c13b437f063b7238ebe1dcadc2029f657b847ba96f26e64626"}
+{"v": 1, "run": "blind-14-B", "seq": 7, "kind": "timeout", "identity": {"episode_id": "blind-14-B", "request_id": "a364964c4fa241709a3b299a3ebbebb4", "sequence": 2, "execution_id": "76d31829a280"}}
+{"v": 1, "run": "blind-14-B", "seq": 8, "kind": "observe", "current": 1, "identity": {"episode_id": "blind-14-B", "request_id": "a364964c4fa241709a3b299a3ebbebb4", "sequence": 2, "execution_id": "76d31829a280"}}
+{"v": 1, "run": "blind-14-B", "seq": 9, "kind": "decision", "identity": {"episode_id": "blind-14-B", "request_id": "a364964c4fa241709a3b299a3ebbebb4", "sequence": 2, "execution_id": "76d31829a280"}, "expected": 0, "current": 1, "evidence": {}, "verdict": "unknown"}
+{"v": 1, "run": "blind-14-B", "seq": 10, "kind": "tool", "name": "move", "success": false, "phase": "operator_required", "target": [0.01172, 0.01094, 0.92245]}
+{"v": 1, "run": "blind-14-B", "seq": 11, "kind": "handoff", "job": null}
+{"v": 1, "run": "blind-14-B", "seq": 12, "kind": "end", "seconds": 4.218, "usd": 0}

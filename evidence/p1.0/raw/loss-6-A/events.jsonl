@@ -1,0 +1,9 @@
+{"v": 1, "run": "loss-6-A", "seq": 1, "kind": "start", "seed": 6, "case": "loss", "arm": "A", "k": 1, "limit": 120, "task": "68d43c13acf87695f75efd2c630610e71aa65bd2a192308385e18de3596ec9c4", "plan": "065001918d67f175311d7798b705356b3570e566c6af55773d51e8ddfbf4c751", "code": "dd23ff84ab80437170549ec07ed37b1b76e933ca9972f8252d6d73040da34f61"}
+{"v": 1, "run": "loss-6-A", "seq": 2, "kind": "runtime", "executor": "ReplanningToolExecutor"}
+{"v": 1, "run": "loss-6-A", "seq": 3, "kind": "initial", "fingerprint": "cdac3f71cb489c491a0464a299c92ec818e0a29b5ca0880b8e1c620a6d17e6d2"}
+{"v": 1, "run": "loss-6-A", "seq": 4, "kind": "submit", "identity": {"episode_id": "loss-6-A", "request_id": "6c491ce623284ae390d3fcd6ba4f070b", "sequence": 1, "execution_id": "0d313547638b"}, "expected": 0, "remaining": 119, "command": "44a51f057ddb1ec44b08b008ee4cbed5841f06c48eac6f7f9ae66c3dcd99802b"}
+{"v": 1, "run": "loss-6-A", "seq": 5, "kind": "timeout", "identity": {"episode_id": "loss-6-A", "request_id": "6c491ce623284ae390d3fcd6ba4f070b", "sequence": 1, "execution_id": "0d313547638b"}}
+{"v": 1, "run": "loss-6-A", "seq": 6, "kind": "tool", "job": "0d313547638b", "name": "move", "success": false, "phase": "operator_required"}
+{"v": 1, "run": "loss-6-A", "seq": 7, "kind": "handoff", "job": "0d313547638b"}
+{"v": 1, "run": "loss-6-A", "seq": 8, "kind": "lookup", "evidence": {"identity": {"episode_id": "loss-6-A", "request_id": "6c491ce623284ae390d3fcd6ba4f070b", "sequence": 1, "execution_id": "0d313547638b"}, "status": "completed", "execution_status": null, "reply_id": {"episode_id": "loss-6-A", "request_id": "6c491ce623284ae390d3fcd6ba4f070b", "sequence": 1, "execution_id": "0d313547638b"}, "execution": "completed", "before": 0, "after": 1}}
+{"v": 1, "run": "loss-6-A", "seq": 9, "kind": "end", "seconds": 4.331, "usd": 0}

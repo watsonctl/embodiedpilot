@@ -1,0 +1,12 @@
+{"v": 1, "run": "blind-21-B", "seq": 1, "kind": "start", "seed": 21, "case": "blind", "arm": "B", "k": 1, "limit": 120, "task": "68d43c13acf87695f75efd2c630610e71aa65bd2a192308385e18de3596ec9c4", "plan": "p1.1-red-cube-observation-policy", "code": "d7687b1079d2751de1cf3319796a5789c31a8e74b92617b263dad6082f26da2d"}
+{"v": 1, "run": "blind-21-B", "seq": 2, "kind": "runtime", "executor": "ReplanningToolExecutor"}
+{"v": 1, "run": "blind-21-B", "seq": 3, "kind": "capture", "cameras": ["agentview"], "success": true, "snapshot": "d2a346b80cc515a884af2c4d4471f0fe4c327247ccd9ed334e5ba3c1b6016463", "phase": null}
+{"v": 1, "run": "blind-21-B", "seq": 4, "kind": "perception", "camera": "agentview", "found": true, "pixel": [159, 151], "red_pixels": 691, "point": [-0.01078, -0.01676, 0.84323]}
+{"v": 1, "run": "blind-21-B", "seq": 5, "kind": "initial", "fingerprint": "f41d8e015773b1d7b5797ba32fd60face013d8f54df3e5caef62d3224a488428"}
+{"v": 1, "run": "blind-21-B", "seq": 6, "kind": "submit", "identity": {"episode_id": "blind-21-B", "request_id": "b64f191b581c4c488d04837d9b994081", "sequence": 2, "execution_id": "6600d6943aa9"}, "expected": 0, "remaining": 119, "command": "a13d9ba7cd43f53a000f85d14eb025d0fedf409a2bbb4aa6e8cadaea298c2dfa"}
+{"v": 1, "run": "blind-21-B", "seq": 7, "kind": "timeout", "identity": {"episode_id": "blind-21-B", "request_id": "b64f191b581c4c488d04837d9b994081", "sequence": 2, "execution_id": "6600d6943aa9"}}
+{"v": 1, "run": "blind-21-B", "seq": 8, "kind": "observe", "current": 1, "identity": {"episode_id": "blind-21-B", "request_id": "b64f191b581c4c488d04837d9b994081", "sequence": 2, "execution_id": "6600d6943aa9"}}
+{"v": 1, "run": "blind-21-B", "seq": 9, "kind": "decision", "identity": {"episode_id": "blind-21-B", "request_id": "b64f191b581c4c488d04837d9b994081", "sequence": 2, "execution_id": "6600d6943aa9"}, "expected": 0, "current": 1, "evidence": {}, "verdict": "unknown"}
+{"v": 1, "run": "blind-21-B", "seq": 10, "kind": "tool", "name": "move", "success": false, "phase": "operator_required", "target": [-0.01078, -0.01676, 0.92323]}
+{"v": 1, "run": "blind-21-B", "seq": 11, "kind": "handoff", "job": null}
+{"v": 1, "run": "blind-21-B", "seq": 12, "kind": "end", "seconds": 4.291, "usd": 0}

@@ -1,0 +1,11 @@
+{"v": 1, "run": "loss-14-A", "seq": 1, "kind": "start", "seed": 14, "case": "loss", "arm": "A", "k": 1, "limit": 120, "task": "68d43c13acf87695f75efd2c630610e71aa65bd2a192308385e18de3596ec9c4", "plan": "p1.1-red-cube-observation-policy", "code": "d7687b1079d2751de1cf3319796a5789c31a8e74b92617b263dad6082f26da2d"}
+{"v": 1, "run": "loss-14-A", "seq": 2, "kind": "runtime", "executor": "ReplanningToolExecutor"}
+{"v": 1, "run": "loss-14-A", "seq": 3, "kind": "capture", "cameras": ["agentview"], "success": true, "snapshot": "24e0a6a63e2d3723c9df8d408190be06c2c30adafbaad7171b2ec40eac3fd8fa", "phase": null}
+{"v": 1, "run": "loss-14-A", "seq": 4, "kind": "perception", "camera": "agentview", "found": true, "pixel": [168, 166], "red_pixels": 700, "point": [0.01172, 0.01094, 0.84245]}
+{"v": 1, "run": "loss-14-A", "seq": 5, "kind": "initial", "fingerprint": "5c87a5b4064744f10a1aa4e6dd8e731ee3f72813a18cdd68b5f0c10d52fef51f"}
+{"v": 1, "run": "loss-14-A", "seq": 6, "kind": "submit", "identity": {"episode_id": "loss-14-A", "request_id": "3bbadace197d4efcb354bae669749148", "sequence": 2, "execution_id": "bd4fccff6035"}, "expected": 0, "remaining": 119, "command": "4a8746449c3d98c13b437f063b7238ebe1dcadc2029f657b847ba96f26e64626"}
+{"v": 1, "run": "loss-14-A", "seq": 7, "kind": "timeout", "identity": {"episode_id": "loss-14-A", "request_id": "3bbadace197d4efcb354bae669749148", "sequence": 2, "execution_id": "bd4fccff6035"}}
+{"v": 1, "run": "loss-14-A", "seq": 8, "kind": "tool", "name": "move", "success": false, "phase": "operator_required", "target": [0.01172, 0.01094, 0.92245]}
+{"v": 1, "run": "loss-14-A", "seq": 9, "kind": "handoff", "job": null}
+{"v": 1, "run": "loss-14-A", "seq": 10, "kind": "lookup", "evidence": {"identity": {"episode_id": "loss-14-A", "request_id": "3bbadace197d4efcb354bae669749148", "sequence": 2, "execution_id": "bd4fccff6035"}, "status": "completed", "execution_status": null, "reply_id": {"episode_id": "loss-14-A", "request_id": "3bbadace197d4efcb354bae669749148", "sequence": 2, "execution_id": "bd4fccff6035"}, "execution": "completed", "before": 0, "after": 1}}
+{"v": 1, "run": "loss-14-A", "seq": 11, "kind": "end", "seconds": 4.293, "usd": 0}

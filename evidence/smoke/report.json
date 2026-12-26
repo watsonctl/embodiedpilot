@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "title": "Clean-copy live smoke",
+  "summary": {
+    "loss": {
+      "A": {
+        "started": 0,
+        "auto_success": 0,
+        "handoff": 0,
+        "wrong_completion": 0,
+        "aborted": 0,
+        "budget_exhausted": 0,
+        "duplicate": 0,
+        "safety_events": 0,
+        "safety_unknown": 0,
+        "median_seconds": null,
+        "total_seconds": 0,
+        "cost_usd": 0
+      },
+      "B": {
+        "started": 0,
+        "auto_success": 0,
+        "handoff": 0,
+        "wrong_completion": 0,
+        "aborted": 0,
+        "budget_exhausted": 0,
+        "duplicate": 0,
+        "safety_events": 0,
+        "safety_unknown": 0,
+        "median_seconds": null,
+        "total_seconds": 0,
+        "cost_usd": 0
+      },
+      "paired": {
+        "n": 0,
+        "improvements": 0,
+        "regressions": 0,
+        "difference": null,
+        "bootstrap_95": null,
+        "exact_one_sided_p": 1.0,
+        "seeds": []
+      }
+    },
+    "normal": {
+      "A": {
+        "started": 0,
+        "auto_success": 0,
+        "handoff": 0,
+        "wrong_completion": 0,
+        "aborted": 0,
+        "budget_exhausted": 0,
+        "duplicate": 0,
+        "safety_events": 0,
+        "safety_unknown": 0,
+        "median_seconds": null,
+        "total_seconds": 0,
+        "cost_usd": 0
+      },
+      "B": {
+        "started": 1,
+        "auto_success": 1,
+        "handoff": 0,
+        "wrong_completion": 0,
+        "aborted": 0,
+        "budget_exhausted": 0,
+        "duplicate": 0,
+        "safety_events": 0,
+        "safety_unknown": 0,
+        "median_seconds": 13.237,
+        "total_seconds": 13.237,
+        "cost_usd": 0
+      },
+      "paired": {
+        "n": 0,
+        "improvements": 0,
+        "regressions": 0,
+        "difference": null,
+        "bootstrap_95": null,
+        "exact_one_sided_p": 1.0,
+        "seeds": []
+      }
+    },
+    "blind": {
+      "A": {
+        "started": 0,
+        "auto_success": 0,
+        "handoff": 0,
+        "wrong_completion": 0,
+        "aborted": 0,
+        "budget_exhausted": 0,
+        "duplicate": 0,
+        "safety_events": 0,
+        "safety_unknown": 0,
+        "median_seconds": null,
+        "total_seconds": 0,
+        "cost_usd": 0
+      },
+      "B": {
+        "started": 0,
+        "auto_success": 0,
+        "handoff": 0,
+        "wrong_completion": 0,
+        "aborted": 0,
+        "budget_exhausted": 0,
+        "duplicate": 0,
+        "safety_events": 0,
+        "safety_unknown": 0,
+        "median_seconds": null,
+        "total_seconds": 0,
+        "cost_usd": 0
+      },
+      "paired": {
+        "n": 0,
+        "improvements": 0,
+        "regressions": 0,
+        "difference": null,
+        "bootstrap_95": null,
+        "exact_one_sided_p": 1.0,
+        "seeds": []
+      }
+    }
+  },
+  "gate": {
+    "passed": false,
+    "checks": {
+      "loss_sample": false,
+      "loss_improvements": false,
+      "loss_no_regression": true,
+      "loss_significance": false,
+      "normal_baseline_solvable": false,
+      "normal_success_noninferior": false,
+      "normal_latency_cap": false,
+      "no_wrong_completion": true,
+      "blind_always_hands_off": false,
+      "no_simulated_safety_event": true
+    },
+    "normal_median_slowdown": null,
+    "claim_allowed": false
+  },
+  "runs": [
+    {
+      "run": "normal-0-B",
+      "seed": 0,
+      "case": "normal",
+      "arm": "B",
+      "started": true,
+      "ended": true,
+      "native_success": true,
+      "native_outcome": "success_reached",
+      "steps": 74,
+      "native_steps": 74,
+      "seconds": 13.237,
+      "cost_usd": 0,
+      "handoff": false,
+      "aborted": false,
+      "budget_exhausted": false,
+      "duplicate": false,
+      "agent_claim": null,
+      "wrong_completion": false,
+      "auto_success": true,
+      "safety_events": 0,
+      "error": null
+    }
+  ]
+}

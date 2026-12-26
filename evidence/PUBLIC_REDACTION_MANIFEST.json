@@ -1,0 +1,39 @@
+{
+  "schema": "embodiedpilot.public_redaction_manifest.v1",
+  "release_version": "v0.1.0",
+  "created_at": "2026-12-26",
+  "private_originals_modified": false,
+  "note": "This public copy applies minimal pre-publication redactions to non-essential identifiers and the demo closing line. No code logic, experiment seed, threshold, raw episode trace, native score, or protocol condition was changed. Private originals remain unmodified outside this repository.",
+  "redactions": [
+    {
+      "path": "docs/PROTOCOL.md",
+      "original_sha256": "d95d719e8f0ee08aaa2d70047f49d12f9c719aa4d1beca593b08f7c3cd9c2b16",
+      "public_sha256": "a1e341813eb85d7082b48bc3042a756c60fafa871c87c150fb13ad87e7a337dd",
+      "line": 33,
+      "change": "Replaced private experiment-host nickname with 'local Linux experiment host'.",
+      "reason": "Remove non-essential private hardware identifier before public release."
+    },
+    {
+      "path": "evidence/p1.1/frozen/PROTOCOL.md",
+      "original_sha256": "d95d719e8f0ee08aaa2d70047f49d12f9c719aa4d1beca593b08f7c3cd9c2b16",
+      "public_sha256": "a1e341813eb85d7082b48bc3042a756c60fafa871c87c150fb13ad87e7a337dd",
+      "line": 33,
+      "change": "Replaced private experiment-host nickname with 'local Linux experiment host'.",
+      "reason": "Keep frozen protocol copy byte-identical to docs/PROTOCOL.md without private hardware identifier."
+    },
+    {
+      "path": "evidence/p1.1/freeze.json",
+      "original_sha256": "6586f4878ea7dfea172fefd17c937aa1e39d247835461950ced66ab8bf5e49de",
+      "public_sha256": "5f0841429a6e4684f610b1d37e680ee2885221493d10a1f92e14ad0f2061664a",
+      "change": "Updated files['docs/PROTOCOL.md'] SHA-256 to public redacted hash and added redaction_manifest pointer.",
+      "reason": "Maintain internal hash consistency across the public repository while preserving the original hash here."
+    },
+    {
+      "path": "demo/embodiedpilot-p1.mp4",
+      "original_sha256": "fa71fcb3c44a8241e2de29456ff57a8d48d00a586f031c61d0dc8001d7acf8ff",
+      "public_sha256": "e5a7afeff051824145a3b4220b494fe6bbb5781dd994334ed34aa6781ba70a9c",
+      "change": "Re-rendered Slide 8 bottom line from pre-release status text to license and repository URL; stripped metadata via -map_metadata -1 (1280x720, 30 fps H.264 yuv420p, +faststart). Slides 1-7 unchanged.",
+      "reason": "Remove obsolete pre-release footer and container metadata."
+    }
+  ]
+}

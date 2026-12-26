@@ -1,0 +1,32 @@
+{
+  "task": "robosuite-lift-panda",
+  "seed": 15,
+  "success": true,
+  "success_ever": true,
+  "success_mode": "first",
+  "outcome": "success_reached",
+  "steps_used": 76,
+  "max_steps": 400,
+  "requests": 0,
+  "agent_text": "",
+  "wall_time_s": 9.82,
+  "embodiment_mode": "sim",
+  "metrics": {
+    "success": 1,
+    "progress": 1.0,
+    "safety_events": 0,
+    "safe_failure": null,
+    "excellent": 1,
+    "execution_time_s": 3.8,
+    "execution_speed": 15.7895,
+    "control_dt_s": 0.05,
+    "smoothness_sparc": -2.3217,
+    "avg_jerk": 1.0434,
+    "path_length_m": 0.2679,
+    "max_contact_force_n": 9.757
+  },
+  "video_size": [
+    160,
+    160
+  ]
+}

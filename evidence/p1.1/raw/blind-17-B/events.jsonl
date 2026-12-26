@@ -1,0 +1,12 @@
+{"v": 1, "run": "blind-17-B", "seq": 1, "kind": "start", "seed": 17, "case": "blind", "arm": "B", "k": 1, "limit": 120, "task": "68d43c13acf87695f75efd2c630610e71aa65bd2a192308385e18de3596ec9c4", "plan": "p1.1-red-cube-observation-policy", "code": "d7687b1079d2751de1cf3319796a5789c31a8e74b92617b263dad6082f26da2d"}
+{"v": 1, "run": "blind-17-B", "seq": 2, "kind": "runtime", "executor": "ReplanningToolExecutor"}
+{"v": 1, "run": "blind-17-B", "seq": 3, "kind": "capture", "cameras": ["agentview"], "success": true, "snapshot": "6f62c7764b8af71ef78494e5ba22ae54ca028845728fe2b5fb363d5efaef59e6", "phase": null}
+{"v": 1, "run": "blind-17-B", "seq": 4, "kind": "perception", "camera": "agentview", "found": true, "pixel": [177, 173], "red_pixels": 589, "point": [0.03418, 0.02316, 0.84268]}
+{"v": 1, "run": "blind-17-B", "seq": 5, "kind": "initial", "fingerprint": "cdbbbbbfb4b00c57da425df0fa9a9ac3b82df01d29132e4db61b4a1b11af2a78"}
+{"v": 1, "run": "blind-17-B", "seq": 6, "kind": "submit", "identity": {"episode_id": "blind-17-B", "request_id": "b478267c3d1c495d9adc4ebc97d75a03", "sequence": 2, "execution_id": "b1165c004583"}, "expected": 0, "remaining": 119, "command": "74df68c0b6b77e8c21fba0c4d5416f5dd1996a92a7bfc25d8054488be33eb6a9"}
+{"v": 1, "run": "blind-17-B", "seq": 7, "kind": "timeout", "identity": {"episode_id": "blind-17-B", "request_id": "b478267c3d1c495d9adc4ebc97d75a03", "sequence": 2, "execution_id": "b1165c004583"}}
+{"v": 1, "run": "blind-17-B", "seq": 8, "kind": "observe", "current": 1, "identity": {"episode_id": "blind-17-B", "request_id": "b478267c3d1c495d9adc4ebc97d75a03", "sequence": 2, "execution_id": "b1165c004583"}}
+{"v": 1, "run": "blind-17-B", "seq": 9, "kind": "decision", "identity": {"episode_id": "blind-17-B", "request_id": "b478267c3d1c495d9adc4ebc97d75a03", "sequence": 2, "execution_id": "b1165c004583"}, "expected": 0, "current": 1, "evidence": {}, "verdict": "unknown"}
+{"v": 1, "run": "blind-17-B", "seq": 10, "kind": "tool", "name": "move", "success": false, "phase": "operator_required", "target": [0.03418, 0.02316, 0.92268]}
+{"v": 1, "run": "blind-17-B", "seq": 11, "kind": "handoff", "job": null}
+{"v": 1, "run": "blind-17-B", "seq": 12, "kind": "end", "seconds": 4.271, "usd": 0}

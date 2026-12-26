@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "name": "p1.1-observation-policy-receipt-repair",
+  "upstream_commit": "69707e71365e935971015fe293f43637ddd0a713",
+  "task_id": "robosuite-lift-panda",
+  "task_sha256": "68d43c13acf87695f75efd2c630610e71aa65bd2a192308385e18de3596ec9c4",
+  "integration": "robouse",
+  "tool_profile": "direct",
+  "execution_mode": "replanning",
+  "model": "none-fixed-tool-plan",
+  "cases": ["loss", "normal", "blind"],
+  "arms": ["A", "B"],
+  "fault_index": 1,
+  "limits": {
+    "primitive_steps": 120,
+    "wall_seconds": 90,
+    "repair_lookups": 1,
+    "model_tokens": 0,
+    "cost_usd": 0
+  },
+  "dev_seeds": [11, 12],
+  "regression_seeds": [13, 14],
+  "holdout_seeds": [15, 16, 17, 18, 19, 20, 21, 22],
+  "thresholds": {
+    "minimum_pairs": 8,
+    "minimum_improvements": 7,
+    "minimum_normal_successes": 7,
+    "maximum_regressions": 0,
+    "alpha": 0.05,
+    "maximum_normal_median_slowdown": 0.10
+  }
+}

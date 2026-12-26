@@ -1,0 +1,33 @@
+name: offline-evidence-ci
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Offline replay
+        run: python ep.py replay examples/p1/loss-11-A
+      - name: Offline compare
+        run: python ep.py compare examples/p1/loss-11-A examples/p1/loss-11-B
+      - name: Recompute public report
+        run: python ep.py report examples/p1 --output /tmp/embodiedpilot-report
+      - name: Recompute sealed holdout report
+        run: |
+          python ep.py report evidence/p1.1/raw --seeds 15 16 17 18 19 20 21 22 --title "P1.1 sealed holdout seeds 15-22" --output /tmp/embodiedpilot-holdout
+          diff -u evidence/p1.1/holdout/report.md /tmp/embodiedpilot-holdout/report.md
+      - name: Verify evidence checksums
+        run: sha256sum -c evidence/PUBLIC_MANIFEST.sha256
+      - name: Compile
+        run: python -m compileall -q ep.py pilot.py sim.py visual_plan.py
